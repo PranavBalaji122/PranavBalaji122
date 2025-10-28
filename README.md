@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 -->
 ## Projects
 
-### [Local - Brain](https://github.com/braindead-dev/localbrain)
+### [LocalBrain](https://github.com/braindead-dev/localbrain)
 The LocalBrain repository is a full-stack system that serves as a local “second brain” for AI agents and applications. It features a FastAPI backend, Electron-based frontend, and a connector framework that ingests data from sources like Gmail, Slack, and browser history into a local markdown vault. The system employs two specialized agents — one for ingestion and another for retrieval — and uses a custom MCP (Model Context Protocol) layer to manage and serve personalized context to AI models. 
 
 ### [NBA Sports Betting](https://github.com/PranavBalaji122/betting)
