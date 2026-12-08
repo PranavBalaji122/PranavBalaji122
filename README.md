@@ -1,34 +1,27 @@
+# Pranav Balaji
 
-<!--
-**PranavBalaji122/PranavBalaji122** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Low-Level Systems & Infrastructure
 
-Here are some ideas to get you started:
+- [StarCache](https://github.com/PranavBalaji122/StarCache): distributed KV cache for LLM serving, with a C storage engine, Go/Raft control plane, RAM/NVMe tiering, and SGLang/vLLM integrations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-## Projects
+### Machine Learning & AI
 
-### [ChipCount](https://chipcount.pranavbalaji.org)
-ChipCount is a fully deployed full-stack web application that helps users quickly settle poker games and shared payouts. Built with Next.js, React, Tailwind CSS, and Supabase, it supports authentication, persistent game tracking, sharable results, and instant payout calculations based on cash-ins and cash-outs. The platform uses an optimized settlement algorithm to minimize transactions and includes interactive charts for visualizing player balances and outcomes. Overall, ChipCount turns a normally tedious manual process into a simple, fast, and intuitive experience.
+- [LocalBrain](https://github.com/braindead-dev/localbrain): local context system for AI agents, with a FastAPI backend, Electron frontend, connector-based ingestion, and MCP access to a Markdown knowledge vault.
+- [AI Snake Agent](https://github.com/PranavBalaji122/AI-Snake-Agent): reinforcement learning agent that learns to play Snake using Deep Q-Learning, PyTorch, and Pygame.
+- [Sentiment Aura](https://github.com/PranavBalaji122/Memory-Machines): live speech visualization with streaming transcription, LLM sentiment analysis, and reactive Perlin-noise artwork.
 
-### [LocalBrain](https://github.com/braindead-dev/localbrain)
-The LocalBrain repository is a full-stack system that serves as a local “second brain” for AI agents and applications. It features a FastAPI backend, Electron-based frontend, and a connector framework that ingests data from sources like Gmail, Slack, and browser history into a local markdown vault. The system employs two specialized agents — one for ingestion and another for retrieval — and uses a custom MCP (Model Context Protocol) layer to manage and serve personalized context to AI models. 
+### Financial Markets & Sports Analytics
 
-### [NBA Sports Betting](https://github.com/PranavBalaji122/betting)
-The NBA Sports betting repository is a Python module that leverages sports APIs and machine learning to predict player props for games and identify valuable betting opportunities. It integrates a PostgreSQL database for efficient data storage and management. Currently, the project utilizes a Random Forest Regression model to analyze historical data and optimize predictions, enhancing betting decision-making. Development is ongoing, with plans to implement an LSTM model to further improve forecasting accuracy.
+- [AI HedgeFund](https://github.com/PranavBalaji122/AI-HedgeFund): Python research and paper-trading system with market-data ingestion, modeling services, portfolio risk controls, and a simulated exchange.
+- [NBA Sports Betting](https://github.com/PranavBalaji122/betting): NBA player-prop prediction pipeline using sports APIs, PostgreSQL, and Random Forest regression.
 
-### [AI Snake Agent](https://github.com/PranavBalaji122/AI-Snake-Agent)
-AI-Snake-Agent is an advanced reinforcement learning project that trains an AI to play the classic Snake game. Using a Deep Q-Learning algorithm, the agent continuously interacts with the game environment to develop optimal strategies. The project is built with Python, utilizing PyTorch and Pygame for training and simulation. Over time, the AI improves its gameplay, achieving higher scores through learned decision-making.
+### Developer Tools & Applications
 
-### [Movie-Recomandation-App](https://github.com/PranavBalaji122/Movie-Recomandation-App)
-Movie Library AI is an advanced web application that lets users explore and discover a vast collection of over 45,000 movies. Users can browse detailed movie information, including themes, genres, and reviews, and easily add their choices to a personalized library. Additionally, Movie Library AI provides custom movie recommendations based on the user's current library.
+- [ChipCount](https://github.com/PranavBalaji122/chipCount): poker settlement app built with Next.js and Supabase, with persistent game tracking, shareable results, and payout calculations that reduce transfers.
+- [Movie Library AI](https://github.com/PranavBalaji122/Movie-Recomandation-App): movie discovery app with a catalog of over 45,000 titles, personal libraries, and recommendations based on saved movies.
 
-### [Portfolio Website](https://portfolio-website-pranavbalaji122s-projects.vercel.app/)
-Designed and developed a personal portfolio website utilizing React Js and CSS, showcasing a collections of projects
+### Personal
+
+- [Personal Portfolio](https://github.com/PranavBalaji122/PortfolioWebsite): personal website built with React and CSS.
+
+[website](https://portfolio-website-pranavbalaji122s-projects.vercel.app/) · [email](mailto:pranavbalaji9276@gmail.com)
